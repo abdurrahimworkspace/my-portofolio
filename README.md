@@ -1,36 +1,19 @@
 # Portofolio — Abdurrahim
 
-Portofolio pribadi berbasis **Next.js (App Router)** dengan desain *Obsidian Precision*, studi kasus proyek terstruktur, galeri sertifikat interaktif (lightbox), dan pengelolaan konten terpusat di `content/site.json`.
+Selamat datang di repositori situs portofolio pribadi saya. Situs ini memuat rangkuman proyek, keahlian, sertifikasi, riwayat pendidikan, serta CV terbaru.
 
-## Menjalankan di komputer
-```bash
-npm install
-npm run dev      # buka http://localhost:3000
-```
+**Kunjungi situs:** [my-portofolio-flame-eight.vercel.app](https://my-portofolio-flame-eight.vercel.app/)
 
-## Mengubah isi (tanpa menyentuh kode)
-Edit `content/site.json`, lalu simpan.
+## Isi Utama
 
-| Ingin mengubah | Edit di |
-|---|---|
-| Nama, peran, status ketersediaan, tagline | `name`, `role`, `status`, `location`, `tagline` |
-| Angka bukti di Hero | `metrics` (4 kartu metrik ringkas) |
-| Tentang saya & prinsip kerja | `about`, `principles`, `facts` |
-| Foto profil | ganti `public/images/profil.jpg` |
-| CV | ganti `public/CV_Abdurrahim.pdf` |
-| Pendidikan, IPK & progres IP per semester | `education` (`gpa`, `gpaScale`, `semesters`, `notes`) |
-| Hard skill | `skills.hard` (`group`, `icon`: `shield`/`code`/`cpu`/`smartphone`, `items`) |
-| Soft skill berbasis bukti | `skills.soft` (`title`, `proof`) |
-| Proyek & studi kasus | `projects` — `featured: true` menjadi proyek unggulan; `slug` menjadi rute `/proyek/<slug>` |
-| Gambar proyek | taruh file di `public/images/proyek/<slug>/`, isi `cover` atau `images` (`[{ "src": "...", "caption": "..." }]`) |
-| Link repo / demo proyek | `links` (`[{ "label": "Demo Live", "url": "https://..." }, { "label": "Repository GitHub", "url": "https://..." }]`) |
-| Sertifikat | `certifications` — gambar di `public/images/sertifikat/`, `url` untuk link verifikasi |
-| Pencapaian non-sertifikat | `achievements` (`tag`, `title`, `detail`) |
-| Kontak & tombol salin email | `email`, `contactNote`, `links` |
+- **Proyek & Studi Kasus** — Rangkuman karya pilihan di bidang web, mobile, AI, dan sistem.
+- **Keahlian & Sertifikat** — Daftar kompetensi teknis, soft skill, serta sertifikasi terverifikasi.
+- **Pendidikan & CV** — Informasi akademik serta tautan unduh CV (PDF).
 
-Field opsional yang dibiarkan kosong (`""` atau `[]`) otomatis disembunyikan.
+## Kontak
 
-## Deploy ke Vercel
-1. Push folder ini ke repository GitHub.
-2. Di vercel.com pilih **Add New → Project**, impor repository tersebut (framework terdeteksi otomatis sebagai Next.js).
-3. Klik **Deploy**. Setiap kali kamu `git push`, situs diperbarui otomatis.
+Terima kasih telah berkunjung. Untuk peluang magang, kerja sama, atau diskusi lebih lanjut, silakan hubungi saya melalui:
+
+- **Email:** abdurrahim.workspace@gmail.com
+- **LinkedIn:** [linkedin.com/in/abdurrahimalim](https://www.linkedin.com/in/abdurrahimalim)
+- **GitHub:** [@abdurrahimworkspace](https://github.com/abdurrahimworkspace)
