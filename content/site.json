@@ -1,0 +1,447 @@
+{
+  "name": "Abdurrahim",
+  "role": "Full-Stack, AI & Systems Engineer",
+  "status": "Tersedia untuk Magang & Posisi Junior Engineer",
+  "location": "Malang, Jawa Timur · Terbuka untuk Remote",
+  "tagline": "Membangun aplikasi web & mobile siap produksi serta infrastruktur keamanan agen AI berbasis Rust dan Linux — dari arsitektur full-stack hingga deployment.",
+  "email": "abdurrahim.workspace@gmail.com",
+  "cv": "/CV_Abdurrahim.pdf",
+  "photo": "/images/profil.jpg",
+
+  "metrics": [
+    { "value": "3,94", "label": "IPK Kumulatif", "sub": "4,00 di Sem. 2 · 40 SKS" },
+    { "value": "5", "label": "Proyek Terkurasi", "sub": "Systems OS, Web, AI & Mobile" },
+    { "value": "5", "label": "Sertifikasi Aktif", "sub": "IBM SkillsBuild, GDG & TOAFL" },
+    { "value": "0 Crates", "label": "AVOM Guard (Rust)", "sub": "54 Commit · 10 Vektor Red-Team" }
+  ],
+
+  "about": [
+    "Saya adalah developer dengan fokus pada rekayasa full-stack, sistem berbasis AI, dan keamanan infrastruktur Linux. Terbiasa merancang arsitektur dari nol — mulai dari API terpisah (decoupled), antarmuka responsif, hingga sandbox kernel Rust tanpa dependensi eksternal.",
+    "Dalam proyek tim maupun mandiri, saya sering memegang peran kepemimpinan teknis: menyusun pembagian modul, menjaga kualitas dokumentasi, serta menuntaskan sprint hingga tahap deployment. Di luar pekerjaan inti, saya terus memperdalam ekosistem smart contract dan Web3."
+  ],
+
+  "principles": [
+    {
+      "title": "Keamanan Sejak Desain",
+      "desc": "Menerapkan pendekatan fail-closed, isolasi hak akses, dan validasi ketat sejak tahap arsitektur — bukan sekadar tambalan di akhir."
+    },
+    {
+      "title": "Kepemilikan End-to-End",
+      "desc": "Terbiasa merancang struktur proyek, membangun API dan antarmuka, hingga men-deploy dan memverifikasi keandalan sistem secara langsung."
+    },
+    {
+      "title": "Dokumentasi & Bukti Terukur",
+      "desc": "Setiap proyek dilengkapi dokumentasi arsitektur, panduan setup yang jelas, pengujian terotomasi, serta roadmap kerja yang terukur."
+    }
+  ],
+
+  "facts": [
+    "Malang, Jawa Timur, Indonesia",
+    "Bahasa: Indonesia (asli), Arab (TOAFL 623), Inggris (teknis)",
+    "Fokus: Full-Stack, AI Engineering & Systems Security"
+  ],
+
+  "education": [
+    {
+      "school": "Universitas Brawijaya",
+      "degree": "D3 Teknologi Informasi",
+      "period": "2025 – sekarang",
+      "gpa": "3,94",
+      "gpaScale": "4,00",
+      "semesters": [
+        { "label": "Semester 1", "period": "Ganjil 2025/2026", "ip": 3.88, "sks": 20, "courses": "8/8 lulus" },
+        { "label": "Semester 2", "period": "Genap 2025/2026", "ip": 4.00, "sks": 20, "courses": "7/7 lulus" }
+      ],
+      "notes": [
+        "40 / 40 SKS lulus tanpa mengulang",
+        "Tren IP meningkat (+0,12) mencapai 4,00 sempurna di Semester 2"
+      ]
+    }
+  ],
+
+  "skills": {
+    "hard": [
+      {
+        "group": "Systems & AI Security",
+        "icon": "shield",
+        "items": [
+          "Rust (Systems / Zero-Dep)",
+          "Linux Sandbox (Landlock & Seccomp-BPF)",
+          "MCP Protocol (JSON-RPC 2.0)",
+          "Suricata IDS",
+          "systemd Hardening & Btrfs",
+          "Ed25519 / OpenSSL",
+          "Linux / WSL2 & strace"
+        ]
+      },
+      {
+        "group": "Full-Stack Web",
+        "icon": "code",
+        "items": [
+          "TypeScript / JavaScript",
+          "React & Vite",
+          "Next.js",
+          "Laravel & Sanctum",
+          "Node.js & Express.js",
+          "Tailwind CSS",
+          "PHP",
+          "REST API"
+        ]
+      },
+      {
+        "group": "AI, Data & Cloud",
+        "icon": "cpu",
+        "items": [
+          "Python",
+          "Gemini API (Google GenAI SDK)",
+          "Arsitektur AI Agent",
+          "Supabase",
+          "MySQL",
+          "PostgreSQL",
+          "Upstash Redis",
+          "Docker / Bootc"
+        ]
+      },
+      {
+        "group": "Mobile & Fondasi",
+        "icon": "smartphone",
+        "items": [
+          "Flutter (Material 3)",
+          "Dart",
+          "Firebase Auth",
+          "Drift (SQLite)",
+          "Java",
+          "Bash Scripting",
+          "Git & Jira",
+          "Solidity (Web3)"
+        ]
+      }
+    ],
+    "soft": [
+      {
+        "title": "Kepemimpinan Teknis",
+        "proof": "Memimpin perancangan arsitektur dan pembagian modul pada proyek tim lintas platform (KateringKita & EthicAdvisor)."
+      },
+      {
+        "title": "Pemecahan Masalah Sistematis",
+        "proof": "Merancang kebijakan fail-closed, audit red-team 10 vektor, dan debugging lintas layer OS hingga aplikasi."
+      },
+      {
+        "title": "Pembelajaran Mandiri Cepat",
+        "proof": "Menguasai Rust systems programming, Linux sandbox, dan arsitektur AI Agent secara otodidak hingga tuntas 7 sprint."
+      },
+      {
+        "title": "Kolaborasi & Dokumentasi",
+        "proof": "Mengelola roadmap berbasis sprint di Jira, blueprint teknis, dan panduan onboarding repository GitHub."
+      },
+      {
+        "title": "Komunikasi & Penulisan Ilmiah",
+        "proof": "Menyusun karya ilmiah terstruktur (MKTIQ) serta 8 modul dokumentasi teknis praktis AVOM Academy."
+      },
+      {
+        "title": "Komunikasi Multibahasa",
+        "proof": "Penutur asli bahasa Indonesia, mahir bahasa Arab (TOAFL 623), serta terbiasa membaca dokumentasi teknis berbahasa Inggris."
+      }
+    ]
+  },
+
+  "projects": [
+    {
+      "slug": "avom-os",
+      "title": "AVOM OS",
+      "category": "Systems & AI",
+      "label": "Proyek Unggulan · Open-Source",
+      "featured": true,
+      "status": "Aktif · 7/7 Sprint",
+      "role": "Arsitek & Lead Developer",
+      "period": "Desember 2026",
+      "team": "Proyek Mandiri · Apache-2.0",
+      "summary": "Sistem operasi AI-native dengan sandbox kernel Rust tanpa dependensi, proxy MCP, broker GUI Wayland, dan pembaruan OTA atomik bertanda tangan Ed25519.",
+      "problem": "Agen AI otonom membutuhkan akses ke terminal, berkas, dan antarmuka grafis, namun eksekusi langsung tanpa batas kernel berisiko membocorkan rahasia, merusak sistem berkas, atau dibajak melalui prompt injection.",
+      "overview": "AVOM OS merancang arsitektur pertahanan berlapis (defense-in-depth) yang memisahkan kecerdasan model AI dari otoritas eksekusi. Seluruh aksi agen disaring melalui AVOM Guard (Rust murni) dengan pelacakan taint monotonik, kebijakan fail-closed, rollback instan berbasis SHA-256, dan gerbang input perangkat keras agar AI tidak dapat mengklik dialog keamanan secara virtual.",
+      "architecture": [
+        "AVOM Guard (Rust murni, 0 crate): Policy Engine L0–L4, Taint State, Landlock LSM v6, Seccomp-BPF, User/Net Namespace, CAS SHA-256 rollback, dan audit.jsonl berantai hash.",
+        "AVOM MCP Proxy (Python): Jembatan JSON-RPC 2.0 stdio untuk Antigravity, Claude, GPT, dan LLM lokal dengan pelacakan taint monotonik.",
+        "AVOM Core & Wayland Broker: Hybrid Model Router (data SECRET wajib lokal), Dual-LLM Quarantine, cgroups v2 Anti-Lag, dan Secure Attention Layer (L3 Hardware-Only Gate).",
+        "Immutable OS & Release Pipeline: Containerfile Bootc, systemd hardening, ZRAM/BBR/nftables, UEFI Live ISO, Ed25519 signing, Secure Boot MOK RSA-4096, dan Atomic A/B OTA Btrfs."
+      ],
+      "features": [
+        "Sandbox kernel AVOM Guard (Rust murni, 0 crate): Policy Engine L0–L4, Landlock LSM v6, Seccomp-BPF, User/Net Namespace, dan rollback instan CAS SHA-256.",
+        "AVOM MCP Tool Proxy (JSON-RPC 2.0 stdio): Menjembatani Antigravity, Claude, GPT, dan LLM lokal dengan pelacakan taint monotonik serta dukungan .avomignore.",
+        "AVOM Core Hybrid Model Router: Memisahkan pemrosesan data rahasia (SECRET) ke model lokal, Dual-LLM Quarantine, dan Anti-Lag Lifecycle Daemon (cgroups v2).",
+        "Display & Input Broker Wayland: Headless Wayland/Hyprland terisolasi, Focus Guard, dan Secure Attention Layer (L3 Hardware-Only Gate) anti-klik virtual AI.",
+        "Immutable Bootc & Profil Sistem: Containerfile ber-hardening systemd, ZRAM zstd, BBR, nftables, earlyoom, driver GPU/Wayland, dan UEFI Live ISO VirtualBox.",
+        "Atomic A/B OTA & Code Signing: Manifest Ed25519, sertifikat UEFI Secure Boot MOK (RSA-4096), pemindai anti-leak kunci privat, dan auditor kepatuhan Apache-2.0."
+      ],
+      "highlights": [
+        "Menulis sandbox keamanan dalam Rust murni (0 dependensi crate eksternal) guna mengeliminasi risiko supply-chain attack.",
+        "Menyelesaikan 7 dari 7 sprint roadmap (54 commit, 285 berkas) lintas Rust, Python, Shell, Lua, dan Dockerfile.",
+        "Memverifikasi ketahanan sistem lewat suite pengujian terotomasi serta audit red-team 10 vektor serangan.",
+        "Menyusun 8 modul kurikulum AVOM Academy (30% teori / 70% praktik) yang selaras dengan implementasi kode."
+      ],
+      "challenges": [
+        "Menjaga kompatibilitas sandbox Landlock & isolasi namespace di lingkungan WSL2 serta VirtualBox EFI tanpa mengorbankan pendekatan fail-closed.",
+        "Mencegah serangan symlink taint dan eskalasi klik virtual melalui pemisahan Focus Guard dan Hardware-Only Gate."
+      ],
+      "metrics": [
+        { "value": "0 Crates", "label": "Rust Murni" },
+        { "value": "54", "label": "Commit Aktif" },
+        { "value": "285", "label": "Total Berkas" },
+        { "value": "10 Vektor", "label": "Audit Red-Team" }
+      ],
+      "stack": ["Rust", "Python", "Linux Kernel (Landlock / Seccomp)", "MCP JSON-RPC 2.0", "Wayland / Hyprland", "Btrfs / Bootc", "Ed25519 & OpenSSL", "Bash"],
+      "cover": "",
+      "images": [
+        { "src": "/images/proyek/avom/avom-lockup.svg", "caption": "Identitas Visual Resmi AVOM OS — Continuum Gate (Astral Violet)" },
+        { "src": "/images/proyek/avom/astral-horizon.png", "caption": "AVOM Shell Desktop Wallpaper — Astral Horizon" },
+        { "src": "/images/proyek/avom/obsidian-monolith.png", "caption": "AVOM Shell Desktop Wallpaper — Obsidian Monolith" }
+      ],
+      "links": [
+        { "label": "Repository GitHub", "url": "https://github.com/abdurrahimworkspace/avom" }
+      ]
+    },
+    {
+      "slug": "ethicadvisor",
+      "title": "EthicAdvisor",
+      "category": "Full-Stack Web",
+      "label": "Full-Stack · Live",
+      "featured": false,
+      "status": "Live di Vercel",
+      "role": "Full-Stack Developer",
+      "period": "2026",
+      "team": "Proyek Tim",
+      "summary": "Platform kepatuhan ESG, regulasi OJK, dan indikator SDG untuk perusahaan fintech.",
+      "problem": "Perusahaan fintech membutuhkan evaluasi kepatuhan terhadap prinsip Environmental, Social, Governance (ESG) serta regulasi OJK secara objektif dan terstandarisasi, bukan sekadar pelaporan manual yang rawan bias.",
+      "overview": "EthicAdvisor membantu tim fintech memantau dan menilai tingkat kepatuhan ESG, OJK, dan target SDG melalui sistem penilaian terstruktur dengan ambang batas yang jelas serta antarmuka terpisah dari API backend.",
+      "architecture": [
+        "Frontend SPA dibangun menggunakan React, Vite, dan Tailwind CSS v4 dengan Axios instance terpusat serta ProtectedRoute.",
+        "Backend REST API dibangun dengan Laravel 13 dan Laravel Sanctum untuk autentikasi token serta pengelolaan basis data MySQL."
+      ],
+      "features": [
+        "Autentikasi pengguna dengan Laravel Sanctum (registrasi, login, dan proteksi rute)",
+        "Dashboard kepatuhan interaktif dengan indikator ESG, OJK, dan SDG",
+        "Mesin penilaian berbasis ambang batas kepatuhan terstruktur"
+      ],
+      "highlights": [
+        "Merancang rumus penilaian ESG dan ambang batas kepatuhan fintech",
+        "Membangun arsitektur terpisah (decoupled): frontend React dan backend Laravel REST API",
+        "Men-deploy frontend ke Vercel agar dapat diuji publik secara langsung"
+      ],
+      "challenges": [
+        "Menjaga konsistensi kontrak API dan proteksi rute terautentikasi antara frontend SPA di Vercel dengan backend Laravel."
+      ],
+      "metrics": [
+        { "value": "Live", "label": "Deploy di Vercel" },
+        { "value": "Decoupled", "label": "React + Laravel API" },
+        { "value": "ESG · OJK", "label": "Fokus Kepatuhan" }
+      ],
+      "stack": ["React", "Vite", "Tailwind CSS", "Laravel", "Sanctum", "MySQL"],
+      "cover": "",
+      "images": [],
+      "links": [
+        { "label": "Demo Live", "url": "https://ethic-advidsor.vercel.app" },
+        { "label": "Repository GitHub", "url": "https://github.com/abdurrahimworkspace/EthicAdvidsor" }
+      ]
+    },
+    {
+      "slug": "kateringkita",
+      "title": "KateringKita",
+      "category": "Mobile",
+      "label": "Mobile · Proyek Tim",
+      "featured": false,
+      "status": "Open-Source",
+      "role": "Mobile & Product Developer",
+      "period": "2026",
+      "team": "Proyek Tim (PBL)",
+      "summary": "Platform pemesanan katering dan dana usaha (danus) mahasiswa dengan kalkulator paket dan generator pesanan WhatsApp.",
+      "problem": "Pemesanan katering dan dana usaha (danus) di lingkungan kampus sering berantakan karena pencatatan kuota stok tidak sinkron, perhitungan porsi manual, dan format pesan order ke penjual yang tidak seragam.",
+      "overview": "KateringKita (Kuliner Danus) menyederhanakan alur pemesanan katering kampus melalui aplikasi Flutter Material 3 yang menggabungkan indikator stok real-time, penahanan kuota saat checkout, perencana anggaran Danus AI Planner, dan pengiriman pesanan langsung via WhatsApp.",
+      "architecture": [
+        "Aplikasi mobile Flutter (Material Design 3) dengan state management ChangeNotifier dan penyimpanan lokal Drift (SQLite).",
+        "Integrasi intent WhatsApp untuk pratinjau, penyuntingan, dan pengiriman ringkasan pesanan otomatis."
+      ],
+      "features": [
+        "Beranda dengan pencarian, filter kategori, banner promo, dan indikator stok real-time",
+        "Detail produk dengan pilihan porsi (Standard/Jumbo) dan perhitungan harga dinamis",
+        "Checkout dengan timer penahanan kuota serta rincian subtotal, biaya layanan, dan total",
+        "Generator pesanan WhatsApp: pratinjau, edit, salin, dan buka langsung di WhatsApp",
+        "Danus AI Planner: kalkulator paket katering berdasarkan anggaran dan jumlah orang",
+        "Pelacakan riwayat pesanan, wishlist, dan pengelolaan profil pengguna"
+      ],
+      "highlights": [
+        "Membangun antarmuka Flutter Material 3 yang responsif lengkap dengan alur detail produk, keranjang, dan checkout",
+        "Mengimplementasikan mekanisme Quota Hold countdown dan generator pesan WhatsApp satu klik",
+        "Mengembangkan fitur Danus AI Planner untuk membantu panitia menghitung estimasi paket dari budget"
+      ],
+      "challenges": [
+        "Menjaga sinkronisasi status stok dan timer penahanan kuota agar pengguna tidak melakukan checkout ganda."
+      ],
+      "metrics": [
+        { "value": "Material 3", "label": "UI Mobile Flutter" },
+        { "value": "6 Alur", "label": "Fitur End-to-End" },
+        { "value": "WA Intent", "label": "Order Otomatis" }
+      ],
+      "stack": ["Flutter (Material 3)", "Dart", "ChangeNotifier", "Drift (SQLite)", "WhatsApp Intent"],
+      "cover": "",
+      "images": [],
+      "links": [
+        { "label": "Repository GitHub", "url": "https://github.com/abdurrahimworkspace/KateringKita" },
+        { "label": "Repository Mobile (PBL)", "url": "https://github.com/abdurrahimworkspace/kateringkita-mobile" }
+      ]
+    },
+    {
+      "slug": "mas-tani-ai",
+      "title": "Mas Tani AI",
+      "category": "Systems & AI",
+      "label": "Web AI · Agritech",
+      "featured": false,
+      "status": "Prototipe",
+      "role": "Full-Stack & AI Developer",
+      "period": "2026",
+      "team": "Proyek Aplikasi",
+      "summary": "Asisten pertanian multimodal berbasis AI untuk membantu petani Indonesia mendiagnosis penyakit tanaman lewat suara dan kamera.",
+      "problem": "Petani lapangan sering kesulitan mengetik kueri teknis panjang saat menghadapi gejala hama atau penyakit tanaman, dan membutuhkan respons cepat dalam antarmuka yang akrab.",
+      "overview": "Mas Tani AI adalah asisten pertanian berbasis AI yang dirancang agar mudah dipakai petani Indonesia: cukup berbicara atau memotret kondisi tanaman untuk menerima saran perawatan, terhubung ke forum komunitas, serta terintegrasi dengan WhatsApp.",
+      "architecture": [
+        "Aplikasi web Next.js 14 dengan pemrosesan multimodal Gemini API (suara & pengenalan citra tanaman).",
+        "Persistensi data di Supabase serta caching dan rate-limiting menggunakan Upstash Redis."
+      ],
+      "features": [
+        "Interaksi input dan output berbasis suara yang ramah pengguna lapangan",
+        "Diagnosis visual penyakit tanaman langsung melalui kamera",
+        "Forum komunitas \"Rembuk Tani\" untuk berbagi solusi antarpetani",
+        "Integrasi kanal WhatsApp untuk jangkauan informasi yang lebih luas"
+      ],
+      "highlights": [
+        "Membangun alur input/output suara dan analisis gambar penyakit tanaman menggunakan Gemini API",
+        "Mengembangkan fitur forum komunitas serta integrasi notifikasi WhatsApp"
+      ],
+      "challenges": [
+        "Merancang antarmuka sesederhana mungkin agar fitur suara dan kamera tetap nyaman dipakai di perangkat mobile dengan koneksi terbatas."
+      ],
+      "metrics": [
+        { "value": "Multimodal", "label": "Suara & Kamera" },
+        { "value": "Gemini API", "label": "Diagnosis Tanaman" },
+        { "value": "Rembuk Tani", "label": "Komunitas & WA" }
+      ],
+      "stack": ["Next.js 14", "Supabase", "Gemini API", "Upstash Redis"],
+      "cover": "",
+      "images": [],
+      "links": []
+    },
+    {
+      "slug": "warispro",
+      "title": "WarisPro",
+      "category": "Mobile",
+      "label": "Mobile · Faraid",
+      "featured": false,
+      "status": "Aplikasi Mobile",
+      "role": "Flutter Developer",
+      "period": "2026",
+      "team": "Proyek Mandiri",
+      "summary": "Kalkulator pembagian waris Islam (faraid) multi-bahasa dengan ekspor laporan PDF.",
+      "problem": "Perhitungan pembagian harta waris sesuai kaidah faraid melibatkan banyak kondisi bersyarat (hijab, aul, dan radd) yang rawan keliru jika dihitung manual tanpa panduan jelas.",
+      "overview": "WarisPro mengotomatiskan perhitungan bagian masing-masing ahli waris sesuai kaidah fikih mazhab Syafi'i/Hanbali, dilengkapi dukungan empat bahasa dan ekspor dokumen PDF agar mudah dipahami dan dibagikan ke keluarga.",
+      "features": [
+        "Mesin perhitungan faraid berdasarkan kaidah mazhab Syafi'i dan Hanbali",
+        "Dukungan empat bahasa: Indonesia, Inggris, Mandarin Sederhana, dan Rusia",
+        "Ekspor rincian hasil perhitungan langsung ke format PDF",
+        "Alur onboarding terpandu serta autentikasi pengguna via Firebase Auth"
+      ],
+      "highlights": [
+        "Mengimplementasikan mesin logika perhitungan faraid beserta validasi aturan bagian dan penghalang (hijab)",
+        "Menambahkan lokalisasi 4 bahasa dan fitur ekspor PDF untuk laporan yang rapi"
+      ],
+      "challenges": [
+        "Memodelkan aturan pengecualian dan prioritas ahli waris ke dalam logika deterministik yang tetap mudah diaudit."
+      ],
+      "metrics": [
+        { "value": "2 Mazhab", "label": "Syafi'i & Hanbali" },
+        { "value": "4 Bahasa", "label": "ID · EN · ZH · RU" },
+        { "value": "PDF", "label": "Ekspor Laporan" }
+      ],
+      "stack": ["Flutter", "Dart", "Firebase Auth"],
+      "cover": "",
+      "images": [],
+      "links": []
+    }
+  ],
+
+  "certifications": [
+    {
+      "title": "Build an AI Agent — Digital Credential",
+      "issuer": "IBM SkillsBuild",
+      "date": "Desember 2026",
+      "badge": "Credly Verified",
+      "detail": "Kredensial digital resmi IBM SkillsBuild atas penyelesaian jalur perancangan dan pembangunan agen AI (PLAN-485AD4195FE9).",
+      "image": "/images/sertifikat/ibm-build-ai-agent-badge.jpg",
+      "url": "https://www.credly.com/go/o6J4qjC5"
+    },
+    {
+      "title": "Introduction to Large Language Models",
+      "issuer": "IBM SkillsBuild",
+      "date": "November 2026",
+      "badge": "AI & LLM",
+      "detail": "Pelatihan fondasi Large Language Models, arsitektur transformer, dan penerapan model bahasa (ALM-COURSE_4058915).",
+      "image": "/images/sertifikat/ibm-intro-llm.jpg",
+      "url": ""
+    },
+    {
+      "title": "Lab: Troubleshoot Your Code Using IBM Bob",
+      "issuer": "IBM SkillsBuild",
+      "date": "Desember 2026",
+      "badge": "Hands-on Lab",
+      "detail": "Praktik langsung pemecahan masalah dan debugging kode menggunakan asisten pengembang berbasis AI (ALM-COURSE_4071307).",
+      "image": "/images/sertifikat/ibm-lab-troubleshoot-bob.jpg",
+      "url": ""
+    },
+    {
+      "title": "Google Cloud Next Extended Surabaya '26",
+      "issuer": "GDG Cloud Surabaya × Women Techmakers",
+      "date": "September 2026",
+      "badge": "Cloud & GenAI",
+      "detail": "Peserta forum teknis Google Cloud yang membahas generative AI, modernisasi aplikasi, cloud database, dan keamanan.",
+      "image": "/images/sertifikat/gcn-extended-surabaya-2026.jpg",
+      "url": "https://event.gdgcloudsurabaya.org/verify/ATT-88e94b1e6b4bfa6755a4ec55"
+    },
+    {
+      "title": "TOAFL — Skor 623",
+      "issuer": "Lisanul Arab, Pare",
+      "date": "Maret 2025 · Berlaku s.d. 2027",
+      "badge": "Bahasa Arab",
+      "detail": "Sertifikasi uji kemahiran bahasa Arab standar TOAFL (istima' 61, tarakib 63, qira'ah 63).",
+      "image": "/images/sertifikat/toafl.jpg",
+      "url": ""
+    }
+  ],
+
+  "achievements": [
+    {
+      "tag": "Akademik",
+      "title": "IP Sempurna 4,00 (Semester 2)",
+      "detail": "Meraih indeks prestasi 4,00 pada Semester Genap 2025/2026 dengan IPK kumulatif 3,94/4,00 (40/40 SKS lulus) di D3 Teknologi Informasi Universitas Brawijaya."
+    },
+    {
+      "tag": "Open-Source & Edukasi",
+      "title": "8 Modul Kurikulum AVOM Academy",
+      "detail": "Merancang dan menulis 8 modul rekayasa sistem, sandbox kernel Linux, dan keamanan agen AI (30% teori / 70% praktik) yang terhubung langsung dengan 7 sprint kode AVOM OS."
+    },
+    {
+      "tag": "Karya Ilmiah",
+      "title": "Makalah MKTIQ — Kerangka Digital-Qur'ani",
+      "detail": "Menyusun makalah ilmiah mengenai literasi digital dan anti-perundungan siber berlandaskan QS. Al-Hujurat: 11 beserta audit struktural dan model implementasi tiga lapis."
+    },
+    {
+      "tag": "Keamanan Siber",
+      "title": "Workshop Konfigurasi Suricata IDS",
+      "detail": "Mengonfigurasi aturan deteksi intrusi Suricata untuk mendeteksi serangan SQL injection dan brute-force secara langsung."
+    }
+  ],
+
+  "contactNote": "Terbuka untuk posisi Magang, Junior Software / AI Engineer, serta kolaborasi proyek open-source. Biasanya merespons dalam 24 jam.",
+  "links": [
+    { "label": "Email", "url": "mailto:abdurrahim.workspace@gmail.com", "text": "abdurrahim.workspace@gmail.com" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/abdurrahimalim", "text": "linkedin.com/in/abdurrahimalim" },
+    { "label": "GitHub", "url": "https://github.com/abdurrahimworkspace", "text": "@abdurrahimworkspace" }
+  ]
+}
