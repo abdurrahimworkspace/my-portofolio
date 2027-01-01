@@ -933,6 +933,12 @@ main,
   background: var(--amber-bg);
 }
 
+.pv-pill-cyan {
+  color: #67e8f9;
+  border-color: rgba(103, 232, 249, 0.35);
+  background: rgba(103, 232, 249, 0.11);
+}
+
 .pv-avom-brand {
   display: flex;
   align-items: center;
@@ -1177,6 +1183,54 @@ main,
   font-family: var(--font-mono), monospace;
   font-size: 0.7rem;
   color: var(--muted);
+}
+
+/* Mockup Nada Music */
+.pv-nada {
+  background:
+    radial-gradient(280px 160px at 80% 18%, rgba(86, 224, 245, 0.15), transparent 68%),
+    radial-gradient(240px 140px at 18% 82%, rgba(139, 92, 246, 0.16), transparent 68%),
+    #0a0d16;
+}
+
+.pv-nada-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pv-nada-eq {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 6px;
+  height: 58px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.pv-nada-bar {
+  flex: 1;
+  border-radius: 99px;
+  background: linear-gradient(180deg, #56e0f5 0%, #8b5cf6 100%);
+}
+
+.pv-nada-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pv-nada-tags span {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.67rem;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #dbeafe;
 }
 
 .pv-fallback-title {

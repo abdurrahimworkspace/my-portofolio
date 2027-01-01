@@ -49,6 +49,29 @@ export function ProjectVisual({ project, variant = 'card' }) {
         </div>
       );
 
+    case 'nada-music':
+      return (
+        <div className={`${cls} pv-ui pv-nada`}>
+          <div className="pv-ui-head">
+            <span className="pv-mono">KOTLIN · MEDIA3 DSP</span>
+            <span className="pv-pill pv-pill-cyan">● 0 IKLAN · 0 MIC</span>
+          </div>
+          <div className="pv-nada-body">
+            <div className="pv-nada-eq" aria-hidden="true">
+              {[38, 62, 82, 54, 70, 92, 66, 78, 52, 42].map((h, idx) => (
+                <span key={idx} className="pv-nada-bar" style={{ height: `${h}%` }} />
+              ))}
+            </div>
+            <div className="pv-nada-tags">
+              <span>10-Band EQ</span>
+              <span>Gema &amp; 3D</span>
+              <span>Lirik Sinkron</span>
+            </div>
+          </div>
+          <div className="pv-ui-foot">APK 3,26 MB · Biquad + Radix-2 FFT Internal</div>
+        </div>
+      );
+
     case 'ethicadvisor':
       return (
         <div className={`${cls} pv-ui pv-ethic`}>

@@ -10,7 +10,7 @@
 
   "metrics": [
     { "value": "3,94", "label": "IPK Kumulatif", "sub": "4,00 di Sem. 2 · 40 SKS" },
-    { "value": "5", "label": "Proyek Terkurasi", "sub": "Systems OS, Web, AI & Mobile" },
+    { "value": "6", "label": "Proyek Terkurasi", "sub": "Systems OS, Web, AI & Mobile" },
     { "value": "5", "label": "Sertifikasi Aktif", "sub": "IBM SkillsBuild, GDG & TOAFL" },
     { "value": "0 Crates", "label": "AVOM Guard (Rust)", "sub": "54 Commit · 10 Vektor Red-Team" }
   ],
@@ -106,6 +106,8 @@
         "group": "Mobile & Fondasi",
         "icon": "smartphone",
         "items": [
+          "Kotlin (Jetpack Compose)",
+          "Android Media3 / DSP",
           "Flutter (Material 3)",
           "Dart",
           "Firebase Auth",
@@ -198,6 +200,55 @@
       ],
       "links": [
         { "label": "Repository GitHub", "url": "https://github.com/abdurrahimworkspace/avom" }
+      ]
+    },
+    {
+      "slug": "nada-music",
+      "title": "Nada",
+      "category": "Mobile",
+      "label": "Android Native · Open-Source",
+      "featured": false,
+      "status": "Rilis v1.0.0 · APK 3,26 MB",
+      "role": "Android & DSP Developer",
+      "period": "Desember 2026",
+      "team": "Proyek Mandiri",
+      "summary": "Pemutar musik offline Android bebas iklan dengan mesin DSP internal (EQ 5 & 10-band, Gema, 3D Surround), visualizer FFT tanpa izin mikrofon, dan lirik sinkron otomatis.",
+      "problem": "Pemutar musik bawaan perangkat maupun aplikasi pihak ketiga di Play Store umumnya dipenuhi iklan mengganggu, pelacak, serta mengunci fitur audio penting seperti equalizer 10-band dan efek suara di balik langganan berbayar.",
+      "overview": "Nada dibangun secara native dengan Kotlin, Jetpack Compose, dan Media3 ExoPlayer sebagai alternatif pemutar musik lokal yang bersih, cepat, dan aman. Seluruh pemrosesan audio dan visualizer spektrum dikerjakan langsung pada stream PCM internal sehingga berjalan konsisten di speaker maupun Bluetooth tanpa memerlukan izin mikrofon.",
+      "architecture": [
+        "Mesin DSP Internal (Kotlin murni, Media3 BaseAudioProcessor): Equalizer 5-band & 10-band berbasis filter Biquad RBJ dengan proteksi Nyquist (aman untuk audio 16 kHz WhatsApp), Bass/Treble shelf, Sekeliling 3D Mid-Side, Gema Schroeder 7 preset ruangan, dan limiter soft-knee tanh anti-pecah.",
+        "Visualizer FFT Tanpa Mikrofon: Radix-2 FFT 512-point zero-allocation membaca langsung stream PCM internal menjadi 32 kanal spektrum real-time tanpa izin RECORD_AUDIO.",
+        "Lapisan Data & Lirik Offline-First: Pemindai MediaStore lintas folder (Music, Download, WhatsApp Audio), persistensi SQLite (WAL) & DataStore untuk playlist/riwayat antrian/auto-resume audio panjang, serta klien HTTPS khusus lrclib.net dengan saklar Mode Offline Ketat.",
+        "Antarmuka Jetpack Compose & MediaSessionService: Tema Obsidian Glass, OLED Hitam, dan Terang dengan warna ambien dinamis dari sampul album (Palette) serta kontrol notifikasi & layar kunci native."
+      ],
+      "features": [
+        "Equalizer 5-Band & 10-Band, 22 preset lintas kategori, Gema 7 ruangan, dan 4 knob rotari (Bass, Treble, Sekeliling 3D, Kenyaringan) terbuka 100% gratis",
+        "Tambahkan Lirik Otomatis & karaoke sinkron lewat LRCLIB (tersimpan lokal offline setelah ditemukan), ditambah impor .lrc, baca tag ID3/FLAC, dan geser timing ±0,5 detik",
+        "4 tema pemutar gratis (Modern Adaptif, Spektrum Live 60fps, Piringan Vinyl berputar, Minimalis Fokus) dan 3 tema aplikasi",
+        "Filter folder & durasi minimal, simpan posisi terakhir otomatis untuk audio panjang/Murottal, skip ±10 detik, kecepatan putar 0.5x–2.0x, dan sleep timer dengan fade-out 5 detik",
+        "Antrian putar dengan 2 slot riwayat (Sejarah 1 & 2), playlist kustom, ubah judul/artis tampilan non-destruktif, serta saklar Mode Offline Ketat & kartu Audit Keamanan"
+      ],
+      "highlights": [
+        "Membangun seluruh pipeline DSP audio (Biquad 10-band, Schroeder Reverb, 3D Surround, soft-knee limiter, dan Radix-2 FFT 512-pt) dalam Kotlin murni tanpa izin mikrofon (RECORD_AUDIO)",
+        "Mengoptimalkan build rilis R8 hingga ukuran APK hanya 3,26 MB dengan 14/14 unit test JVM lulus dan audit izin minimal terverifikasi via aapt2",
+        "Menerapkan kebijakan privasi ketat: 0 iklan, 0 pelacak, usesCleartextTraffic=false, allowlist domain tunggal lrclib.net, dan saklar Mode Offline Ketat"
+      ],
+      "challenges": [
+        "Mencegah ketidakstabilan filter IIR (NaN/distorsi) pada band 14–16 kHz saat memutar audio WhatsApp ber-sample-rate 16 kHz dengan menerapkan Nyquist bypass guard di BiquadFilter.",
+        "Menjaga audio tidak pecah saat boost EQ, Bass, dan Kenyaringan dimaksimalkan bersamaan melalui soft-knee tanh limiter piecewise pada domain float."
+      ],
+      "metrics": [
+        { "value": "3,26 MB", "label": "APK Rilis R8" },
+        { "value": "10-Band", "label": "DSP & FFT Internal" },
+        { "value": "0 Iklan", "label": "0 Mic · 0 Pelacak" },
+        { "value": "14/14", "label": "Unit Test Lulus" }
+      ],
+      "stack": ["Kotlin", "Jetpack Compose", "Android Media3 (ExoPlayer)", "DSP Audio (Biquad & FFT)", "SQLite & DataStore", "LRCLIB API"],
+      "cover": "",
+      "images": [],
+      "links": [
+        { "label": "Unduh APK (v1.0.0)", "url": "https://github.com/abdurrahimworkspace/nadamusic/releases" },
+        { "label": "Repository GitHub", "url": "https://github.com/abdurrahimworkspace/nadamusic" }
       ]
     },
     {
