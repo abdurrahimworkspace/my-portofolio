@@ -10,7 +10,7 @@
 
   "metrics": [
     { "value": "3,94", "label": "IPK Kumulatif", "sub": "4,00 di Sem. 2 · 40 SKS" },
-    { "value": "6", "label": "Proyek Terkurasi", "sub": "Systems OS, Web, AI & Mobile" },
+    { "value": "7", "label": "Proyek Terkurasi", "sub": "Systems OS, Web, AI & Mobile" },
     { "value": "5", "label": "Sertifikasi Aktif", "sub": "IBM SkillsBuild, GDG & TOAFL" },
     { "value": "0 Crates", "label": "AVOM Guard (Rust)", "sub": "54 Commit · 10 Vektor Red-Team" }
   ],
@@ -110,6 +110,8 @@
           "Android Media3 / DSP",
           "Flutter (Material 3)",
           "Dart",
+          "Riverpod",
+          "Hive CE",
           "Firebase Auth",
           "Drift (SQLite)",
           "Java",
@@ -249,6 +251,54 @@
       "links": [
         { "label": "Unduh APK (v1.0.0)", "url": "https://github.com/abdurrahimworkspace/nadamusic/releases" },
         { "label": "Repository GitHub", "url": "https://github.com/abdurrahimworkspace/nadamusic" }
+      ]
+    },
+    {
+      "slug": "zenq",
+      "title": "zenq",
+      "category": "Mobile",
+      "label": "Flutter · Anti-Distraksi",
+      "featured": false,
+      "status": "Rilis v1.0.0 · Android & Web",
+      "role": "Mobile & Product Developer",
+      "period": "Januari 2027",
+      "team": "Proyek Mandiri",
+      "summary": "Aplikasi planner & fokus anti-distraksi untuk mahasiswa dengan Living Study Studio beranimasi, alokasi celah kosong otomatis antar jadwal kuliah, dan mode fokus terkunci.",
+      "problem": "Mahasiswa menghadapi jadwal kuliah yang berubah setiap hari sehingga jeda antar kelas sering terbuang untuk scrolling, sementara tugas dadakan pasca-kuliah mudah mengacaukan rencana belajar malam.",
+      "overview": "zenq menggabungkan mesin penjadwalan dua lapis (Wajib & Fleksibel) dengan Living Study Studio—kanvas meja belajar malam beranimasi yang menyala hangat ketika target tercapai dan meredup saat tugas terlewat—serta Mode Fokus penuh yang menjaga konsentrasi bebas distraksi.",
+      "architecture": [
+        "Flutter Material 3 & Riverpod 3 (AsyncNotifier/Notifier): sinkronisasi reaktif lintas tab Hari Ini, Jadwal Kuliah, Rutinitas, Insight, dan Pengaturan dengan persistensi lokal Hive CE + SharedPreferences.",
+        "Mesin Penjadwalan Dua Lapis (DayPlanBuilder, GapAllocator, PostClassRescheduler): melindungi blok wajib dari penimpaan otomatis, mengisi celah produktif antar kelas dengan task prioritas, serta menyisipkan Recharge Break otomatis.",
+        "Living Study Studio Engine (CustomPainter 60fps): menghitung skor Vitalitas (0–100%), 5 kondisi mood dinamis (thriving hingga rainy), selebrasi partikel cahaya, dan 3 artefak meja belajar yang terbuka seiring streak.",
+        "Native Android Bridge (Kotlin MethodChannel) & Isolasi Lintas Platform: mengelola Screen Pinning (startLockTask), exempt Doze baterai, overlay fokus, dan alarm penalty dengan conditional imports agar tetap berjalan mulus di Web."
+      ],
+      "features": [
+        "Living Study Studio beranimasi dengan lampu meja volumetrik, uap kopi, tanaman responsif, dan 3 artefak meja (Jam Pasir Emas, Tumpukan Riset, Globe Kuningan)",
+        "Status Selesai / Belum Selesai interaktif lengkap dengan strikethrough, badge status, filter kondisional, Quick Add Task (+), serta pull-to-refresh tanpa tombol sia-sia",
+        "Profil rutinitas mahasiswa inklusif & universal (Fokus Akademik, Tech & Kreator, atau Mulai Kosong) dengan jeda Recharge Break otomatis di antara jadwal aktif",
+        "Jadwal kuliah mingguan lengkap dengan preview celah kosong (Celah Kosong) otomatis dan 1-tap Post-Class Rescheduler untuk tugas pasca-kuliah",
+        "Mode Fokus anti-distraksi layar penuh dengan cincin progres, jeda/lanjut, Fokus Cepat (15m–90m), Screen Pinning Android, dan alarm penalty dengan kuis matematika"
+      ],
+      "highlights": [
+        "Terverifikasi lewat 20/20 unit & widget test terotomasi lintas ukuran layar 320px hingga 1200px dengan 0 issue flutter analyze",
+        "Berhasil dikompilasi dan diuji untuk target Web release bundle serta Android debug APK dari satu basis kode",
+        "Merancang arsitektur antarmuka zero-waste yang responsif menggunakan NavigationBar di ponsel dan NavigationRail di desktop"
+      ],
+      "challenges": [
+        "Menjaga konsistensi progres tugas selesai dan tugas cepat ad-hoc saat pengguna mengubah jadwal kuliah atau jeda istirahat melalui mekanisme preservasi state di DayPlanner.",
+        "Mengisolasi dependensi native Android (android_alarm_manager_plus & MethodChannel) dengan conditional imports agar kompilasi Web dan unit test in-memory tetap berjalan cepat tanpa error."
+      ],
+      "metrics": [
+        { "value": "20/20", "label": "Unit & Widget Test" },
+        { "value": "60fps", "label": "Living Study Studio" },
+        { "value": "2-Lapis", "label": "Wajib & Fleksibel" },
+        { "value": "Android+Web", "label": "Lintas Platform" }
+      ],
+      "stack": ["Flutter (Material 3)", "Dart", "Riverpod", "Hive CE", "Kotlin MethodChannel", "Android Alarm Manager"],
+      "cover": "",
+      "images": [],
+      "links": [
+        { "label": "Repository GitHub", "url": "https://github.com/abdurrahimworkspace/zenq" }
       ]
     },
     {

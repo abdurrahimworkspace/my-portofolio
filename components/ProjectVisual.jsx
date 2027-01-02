@@ -72,6 +72,32 @@ export function ProjectVisual({ project, variant = 'card' }) {
         </div>
       );
 
+    case 'zenq':
+      return (
+        <div className={`${cls} pv-ui pv-zenq`}>
+          <div className="pv-ui-head">
+            <span className="pv-mono">FLUTTER · RIVERPOD</span>
+            <span className="pv-pill pv-pill-gold">● STUDIO MENYALA</span>
+          </div>
+          <div className="pv-zenq-desk">
+            <div className="pv-zenq-glow" aria-hidden="true" />
+            <div className="pv-zenq-head">
+              <small>LIVING STUDY STUDIO</small>
+              <strong>Vitalitas 92%</strong>
+            </div>
+            <div className="pv-zenq-meter" aria-hidden="true">
+              <i style={{ width: '92%' }} />
+            </div>
+            <div className="pv-zenq-chips">
+              <span>Jam Pasir</span>
+              <span>Riset</span>
+              <span>Globe</span>
+            </div>
+          </div>
+          <div className="pv-ui-foot">Living Study Studio · Auto-Gap · Focus Lock</div>
+        </div>
+      );
+
     case 'ethicadvisor':
       return (
         <div className={`${cls} pv-ui pv-ethic`}>
